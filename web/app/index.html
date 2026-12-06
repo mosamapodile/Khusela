@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f5f9">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Khusela: help, safely, in your language.">
+  <title>Khusela</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="app.css?v=6">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar" id="bar">
+    <button class="bar-btn" id="back" type="button" hidden aria-label="Back">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <a class="brand" href="#/" id="brand" aria-label="Khusela home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3l11 4v8c0 7-4.7 12.2-11 14-6.3-1.8-11-7-11-14V7z"/><path class="brand-in" d="M16 10l4 4-4 8-4-8z"/></svg></span>
+      <span>Khusela</span>
+    </a>
+    <h1 class="bar-title" id="title"></h1>
+    <div class="bar-actions">
+      <button class="bar-btn" id="speak" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12"/></svg>
+        <span id="speak-label">Listen</span>
+      </button>
+      <button class="exit" id="exit" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        <span id="exit-label">Exit</span>
+      </button>
+    </div>
+  </header>
+  <div class="offline" id="offline" role="status" hidden></div>
+  <main id="main" tabindex="-1"></main>
+  <nav class="tabbar" id="tabs" aria-label="Main"></nav>
+  <div class="modal" id="modal" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="witness" id="witness" hidden aria-hidden="true"></div>
+  <noscript><p class="noscript">Khusela needs JavaScript. If you cannot use the app, dial *135# from any phone, or call the GBV Command Centre free on 0800 428 428.</p></noscript>
+  <script src="i18n.js?v=6"></script>
+  <script src="app.js?v=6"></script>
+</body>
+</html>

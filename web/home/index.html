@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khusela: presentation hub</title>
+  <link rel="icon" href="/app/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="home.css?v=6">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Khusela</p>
+      <h1>One survivor. One ID. Every door.</h1>
+      <p>Follow Thandi's journey live: USSD, the app, the shelter, the caseworker and the police, all on one Universal Survivor ID.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="start">
+      <button id="start" class="big" type="button">▶ Start the demo: open Thandi's app</button>
+      <p id="status" class="status" role="status">Thandi is signed in automatically and her journey is filled in (shelter arrived, statement recorded, turned away by police).</p>
+    </section>
+    <ol class="steps">
+      <li><a id="app" href="/app/#/home"><b>Survivor app</b><span>Home with her ID and QR code, "I am in danger", "I need a safe place", My journey.</span></a></li>
+      <li><a id="verify" href="/dashboard/?verify=" target="_blank" rel="noopener"><b>Police scan her QR</b><span>Opens what the police see: valid ID and who to call, nothing else. Sign in as Police (66666).</span></a></li>
+      <li><a href="/dashboard/" target="_blank" rel="noopener"><b>Shelter and caseworker dashboard</b><span>Shelter: ikhaya / 22222. Caseworker: caseworker / 44444. Responder: desk / 11111.</span></a></li>
+      <li><a href="/app/#/dial"><b>Feature phone (USSD)</b><span>Dial *135#, choose 3, type the PIN 12345 as the voucher. Khusela opens with no data and no app.</span></a></li>
+      <li><a href="/app/reset.html"><b>Seeing an old version?</b><span>Clears old saved copies in this browser and opens the newest app.</span></a></li>
+    </ol>
+    <p class="note">Thandi's PIN is <b>12345</b> (app and USSD). New sign-ups on USSD use the activation code <b>80080</b>. Shelter names are fictional; national help lines are real.</p>
+  </main>
+  <script src="home.js?v=6"></script>
+</body>
+</html>

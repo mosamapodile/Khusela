@@ -1,0 +1,72 @@
+{
+  "articles": [
+    {
+      "id": "rights",
+      "icon": "shield",
+      "title": {"en": "Your rights", "zu": "Amalungelo akho", "xh": "Amalungelo akho", "st": "Ditokelo tsa hao", "af": "Jou regte"},
+      "summary": {"en": "What the police and courts must do for you", "zu": "Lokho amaphoyisa nezinkantolo okufanele bakwenzele kona", "xh": "Oko amapolisa neenkundla ekufuneka bakwenzele kona", "st": "Seo mapolesa le makgotla ba tlamehang ho o etsetsa sona", "af": "Wat die polisie en howe vir jou moet doen"},
+      "body": {"en": [
+        "Abuse is never your fault. South Africa's Domestic Violence Act protects you from physical, sexual, emotional, verbal, psychological and economic abuse, and from stalking, intimidation and damage to your property.",
+        "When you report abuse, the police must:",
+        ["Help you, even if the abuser is your partner or family.", "Tell you about your rights and how to get a protection order.", "Help you find a place to stay and get medical care.", "Open a case if you want to lay a charge."],
+        "If the police turn you away, write down the station, the date and time, and the name or number of the officer if you can. In Khusela, open My File and press \"Police turned me away\". Your caseworker will follow up.",
+        "Refusing to help a survivor is misconduct by the police. You have the right to complain."
+      ]}
+    },
+    {
+      "id": "protection-order",
+      "icon": "book",
+      "title": {"en": "Protection orders", "zu": "Imiyalelo yokuvikela", "xh": "Imiyalelo yokhuseleko", "st": "Ditaelo tsa tshireletso", "af": "Beskermingsbevele"},
+      "summary": {"en": "How to stop someone from hurting or contacting you", "zu": "Indlela yokuvimba umuntu ukuthi akulimaze noma axhumane nawe", "xh": "Indlela yokuthintela umntu ukuba akwenzakalise okanye aqhagamshelane nawe", "st": "Mokgwa wa ho thibela motho ho o utlwisa bohloko kapa ho ikopanya le wena", "af": "Hoe om iemand te keer om jou seer te maak of te kontak"},
+      "body": {"en": [
+        "A protection order is a court order that tells the abuser to stop. It is free, and you do not need a lawyer.",
+        ["Go to the magistrate's court closest to where you live, work or are staying. Ask the clerk for the domestic violence forms.", "A magistrate can give you an interim (temporary) order the same day.", "The order is delivered to the abuser by the sheriff or the police.", "You will get a return date to go back to court for the final order.", "Keep a copy of the order with you, and give one to someone you trust."],
+        "If the abuser breaks the order, call the police. Breaking a protection order is a crime and the abuser can be arrested.",
+        "Your Khusela caseworker can help you with the forms and go with you to court."
+      ]}
+    },
+    {
+      "id": "safety-plan",
+      "icon": "pin",
+      "title": {"en": "Make a safety plan", "zu": "Yenza uhlelo lokuphepha", "xh": "Yenza isicwangciso sokhuseleko", "st": "Etsa moralo wa polokeho", "af": "Maak 'n veiligheidsplan"},
+      "summary": {"en": "Small steps that help when things get dangerous", "zu": "Izinyathelo ezincane ezisiza uma kuba yingozi", "xh": "Amanyathelo amancinci anceda xa izinto ziba yingozi", "st": "Mehato e menyenyane e thusang ha dintho di eba kotsi", "af": "Klein stappe wat help as dinge gevaarlik raak"},
+      "body": {"en": [
+        "A safety plan is what you decide now, so you know what to do later.",
+        ["Choose a safe person and agree on a code word that means \"call the police\".", "Know which rooms have a way out. Avoid the kitchen and bathroom during an argument.", "Learn the Khusela code *135# and the GBV Command Centre number 0800 428 428 by heart.", "Teach your children how to call 10111 and where to go if there is danger.", "Keep a little money and airtime hidden, or with someone you trust.", "Set up Khusela with a trusted contact, so Emergency also alerts them."],
+        "If you are in danger right now, use Emergency or call 10111."
+      ]}
+    },
+    {
+      "id": "pack",
+      "icon": "folder",
+      "title": {"en": "What to take when you leave", "zu": "Okufanele ukuthathe uma uhamba", "xh": "Oko ufanele ukuthathe xa uhamba", "st": "Seo o lokelang ho se nka ha o tsamaya", "af": "Wat om saam te neem as jy vertrek"},
+      "summary": {"en": "Documents and things you and your children will need", "zu": "Amaphepha nezinto wena nezingane zakho enizozidinga", "xh": "Amaxwebhu nezinto wena nabantwana bakho eniza kuzidinga", "st": "Ditokomane le dintho tseo wena le bana ba hao le tla di hloka", "af": "Dokumente en goed wat jy en jou kinders nodig sal hê"},
+      "body": {"en": [
+        "If you can, keep these together in one bag, or keep copies with someone you trust.",
+        ["ID documents for you and your children", "Birth certificates and clinic or Road to Health cards", "Medication and prescriptions", "SASSA card, bank card and any money", "Phone and charger", "School books and uniforms", "Protection order or case number, if you have one", "Clothes for a few days"],
+        "Your safety comes first. If you must leave without these things, leave. Shelters and social workers can help you replace documents."
+      ]}
+    },
+    {
+      "id": "after-assault",
+      "icon": "heart",
+      "title": {"en": "After sexual assault", "zu": "Ngemva kokuhlukunyezwa ngokocansi", "xh": "Emva kokuhlukunyezwa ngokwesondo", "st": "Kamora tlhekefetso ya thobalano", "af": "Na seksuele aanranding"},
+      "summary": {"en": "Medical care in the first 72 hours matters", "zu": "Ukunakekelwa kwezempilo emahoreni angama-72 okuqala kubalulekile", "xh": "Unonophelo lwezempilo kwiiyure ezingama-72 zokuqala lubalulekile", "st": "Tlhokomelo ya bophelo dihoreng tse 72 tsa pele e bohlokwa", "af": "Mediese sorg in die eerste 72 uur is belangrik"},
+      "body": {"en": [
+        "What happened is not your fault. Go to a clinic, hospital or Thuthuzela Care Centre as soon as you can.",
+        ["Within 72 hours you can get medicine that helps prevent HIV (PEP) and emergency contraception.", "If you can, do not wash or change clothes before the exam. This helps keep evidence.", "You can get medical care even if you do not want to open a case now.", "Ask for counselling. It is free."],
+        "Call the GBV Command Centre on 0800 428 428 at any time for support."
+      ]}
+    },
+    {
+      "id": "helping",
+      "icon": "user",
+      "title": {"en": "Helping someone you know", "zu": "Ukusiza umuntu omaziyo", "xh": "Ukunceda umntu omaziyo", "st": "Ho thusa motho eo o mo tsebang", "af": "Help iemand wat jy ken"},
+      "summary": {"en": "How to support a friend or family member safely", "zu": "Ungamsekela kanjani umngane noma ilungu lomndeni ngokuphepha", "xh": "Ungamxhasa njani umhlobo okanye ilungu losapho ngokukhuselekileyo", "st": "Mokgwa wa ho tshehetsa motswalle kapa setho sa lelapa ka polokeho", "af": "Hoe om 'n vriend of familielid veilig te ondersteun"},
+      "body": {"en": [
+        "Listen without judging. Believe them. Let them decide what to do next.",
+        ["Do not confront the abuser. It can make things more dangerous.", "Offer to be their trusted contact in Khusela.", "Agree on a code word they can send you when they need help.", "Help them keep documents or a bag safe at your home.", "If a child is being harmed, you must report it: call Childline on 0800 055 555 or the police."]
+      ]}
+    }
+  ]
+}
