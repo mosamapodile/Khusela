@@ -1,0 +1,228 @@
+
+# ==========================================
+# KHUSELA - PYTHON GITIGNORE
+# ==========================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Python build / distribution
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.python-version
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+secrets.json
+credentials.json
+service-account*.json
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Flask
+instance/
+.webassets-cache/
+
+# FastAPI / application runtime
+*.pid
+*.sock
+logs/
+tmp/
+temp/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+nosetests.xml
+test-results/
+junit.xml
+
+# Type checking / linting
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.spyproject/
+.spyderproject
+.ropeproject/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# IPython
+.ipython/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Packaging / dependency management
+pip-wheel-metadata/
+poetry.toml
+.pdm-python
+.pdm-build/
+__pypackages__/
+.pylock
+
+# Conda
+.conda/
+conda-meta/
+
+# Node.js (if frontend exists)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Cache
+.cache/
+.cache-loader/
+*.cache
+
+# OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows
+ehthumbs.db
+*.lnk
+
+# Linux
+*~
+
+# macOS
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Logs
+*.log
+logs/
+log/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# Generated files
+generated/
+artifacts/
+output/
+outputs/
+
+# Documentation build
+site/
+docs/_build/
+
+# Serverless
+.serverless/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Local configuration
+config.local.py
+settings.local.py
+
+# Test environments
+.hypothesis/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Scrapy
+.scrapy/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# PyCharm
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.orig
+
+# ==========================================
+# END
+# ==========================================
